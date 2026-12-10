@@ -1,0 +1,13 @@
+{"out": "more", "profile": "prof-more", "clickWait": 900, "motion": true, "steps": [
+ ["seedfile", "student-after-today.json"], ["clock", 0, 1, 19], ["go", "/", 4500],
+ ["click", "Practice", true], ["click", "Assurance and Information Systems"], ["click", "The Concept of Assurance"], ["wait", 1000],
+ ["click", "Flash Cards"], ["wait", 1800], ["shot", "fc-front"],
+ ["rec", "flashcards"], ["wait", 600], ["click", "Show the answer"], ["wait", 1100], ["click", "Knew it"], ["wait", 1300], ["click", "Show the answer"], ["wait", 1100], ["click", "Not yet"], ["wait", 1300], ["recstop"],
+ ["click", "Show the answer"], ["wait", 1000], ["shot", "fc-back"],
+ ["go", "/", 3500], ["click", "Practice", true], ["click", "Your insights"], ["wait", 2500], ["shot", "insights"], ["scroll", 620], ["shot", "insights-2"],
+ ["go", "/mistakes", 3000], ["shot", "mistakes"],
+ ["go", "/", 3000], ["click", "Practice", true], ["click", "Law and Taxation"], ["wait", 900], ["click", "Whole subject"], ["wait", 900], ["shot", "subject-whole"], ["click", "Sit an exam"], ["wait", 2500], ["shot", "exam"],
+ ["go", "/profile", 3000], ["shot", "profile"],
+ ["go", "/leaderboard", 3000], ["shot", "ranks"],
+ ["text", 300]
+]}

@@ -1,0 +1,4 @@
+{"out": "sprint", "profile": "prof-sprint2", "clickWait": 1000, "steps": [
+ ["seedfile", "student-with-sprints.json"], ["clock", 0, 1, 19], ["go", "/", 4000],
+ ["click", "Sprint", true], ["wait", 1200], ["click", "Professional Ethics Day 1"], ["wait", 2000], ["shot", "sprint-detail"], ["scroll", 600], ["shot", "sprint-detail-2"], ["scroll", 600], ["shot", "sprint-detail-3"], ["text", 600]
+]}

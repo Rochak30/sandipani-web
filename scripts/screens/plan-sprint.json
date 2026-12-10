@@ -1,0 +1,11 @@
+{"out": "sprint", "profile": "prof-sprint", "clickWait": 1000, "steps": [
+ ["seedfile", "student-after-today.json"], ["clock", 0, 1, 19], ["go", "/", 4000],
+ ["click", "Sprint", true], ["wait", 1000], ["click", "Plan it for me"], ["wait", 1300],
+ ["click", "30 days", true], ["shot", "p1-date"], ["click", "Continue", true], ["wait", 900], ["text", 500],
+ ["click", "Halfway there"], ["shot", "p2-ready"], ["click", "Continue", true], ["wait", 900], ["text", 600],
+ ["click", "45 min", true], ["click", "Evening", true], ["shot", "p3-time"], ["click", "Continue", true], ["wait", 900], ["text", 400],
+ ["click", "Balanced"], ["click", "Continue", true], ["wait", 900], ["shot", "p5-topics"], ["text", 500],
+ ["click", "Looks right", true], ["click", "Continue", true], ["wait", 1800], ["shot", "plan"], ["text", 900],
+ ["click", "Start these"], ["wait", 2500], ["text", 300], ["dump", "student-with-sprints.json"],
+ ["click", "Sprint", true], ["wait", 1500], ["shot", "sprint-tab"], ["scroll", 640], ["shot", "sprint-tab-2"], ["buttons"]
+]}

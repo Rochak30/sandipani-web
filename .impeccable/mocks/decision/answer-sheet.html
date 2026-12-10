@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Answer Sheet · Sandipani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #fbfaf6; --drop: #e2453a; --drop-soft: #f4b3a6; --navy: #1e2a78; --pencil: #202124; --right: #2e9e5b; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; }
+  body { font-family: 'Archivo', system-ui, sans-serif; background: #e9e6dd; color: var(--pencil); }
+  .sheet { position: absolute; left: 40px; top: 24px; right: 40px; bottom: -20px; background: var(--paper); box-shadow: 0 20px 50px -20px rgb(0 0 0 / .35); }
+  /* the OMR timing track down the left edge */
+  .track { position: absolute; left: 22px; top: 28px; bottom: 28px; width: 14px; background: repeating-linear-gradient(180deg, var(--pencil) 0 9px, transparent 9px 26px); }
+  .frame { position: absolute; left: 64px; right: 36px; top: 28px; bottom: 28px; border: 2px solid var(--drop); }
+  .strip { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1.2fr; border-bottom: 2px solid var(--drop); }
+  .cell { padding: 12px 18px; border-right: 1.5px solid var(--drop-soft); color: var(--drop); font-size: 13px; font-weight: 700; font-stretch: 85%; letter-spacing: .02em; }
+  .cell:last-child { border-right: 0; }
+  .cell .val { margin-top: 6px; color: var(--navy); font-size: 22px; font-weight: 800; font-stretch: 100%; letter-spacing: 0; display: flex; gap: 6px; }
+  .box { width: 26px; height: 32px; border: 1.5px solid var(--drop); display: grid; place-items: center; font-size: 18px; color: var(--navy); }
+  .brand { color: var(--navy); font-size: 30px !important; font-weight: 900; font-stretch: 112%; letter-spacing: -.01em !important; }
+  .body { display: grid; grid-template-columns: 1.15fr 1fr; height: calc(100% - 84px); }
+  .left { padding: 52px 48px 40px 44px; border-right: 1.5px dashed var(--drop-soft); position: relative; }
+  h1 { font-size: 86px; line-height: .93; font-weight: 900; font-stretch: 105%; letter-spacing: -.03em; color: var(--navy); text-wrap: balance; }
+  .lede { margin-top: 26px; font-size: 20px; line-height: 1.5; max-width: 560px; color: #3a3f55; }
+  .submit { margin-top: 34px; display: inline-flex; border: 2px solid var(--drop); padding: 6px; }
+  .submit a { display: inline-flex; align-items: center; height: 56px; padding: 0 28px; background: var(--navy); color: #fff; font-weight: 800; font-size: 18px; text-decoration: none; }
+  .submit span { align-self: center; padding: 0 16px; color: var(--drop); font-weight: 700; font-size: 13px; font-stretch: 85%; }
+  .right { padding: 40px 44px; }
+  .qhead { display: flex; justify-content: space-between; color: var(--drop); font-weight: 700; font-size: 13px; font-stretch: 85%; letter-spacing: .02em; }
+  .stem { margin-top: 14px; font-size: 24px; line-height: 1.3; font-weight: 700; color: var(--pencil); }
+  .bubbles { margin-top: 22px; display: grid; gap: 12px; }
+  .b { display: flex; align-items: center; gap: 16px; font-size: 19px; font-weight: 500; }
+  .b i { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--drop); display: grid; place-items: center; font-style: normal; font-weight: 800; color: var(--drop); font-size: 15px; }
+  .b.on i { background: radial-gradient(circle at 40% 35%, #555 0, var(--pencil) 60%); border-color: var(--pencil); color: transparent; box-shadow: inset 0 0 0 3px rgb(255 255 255 / .06); }
+  .marks { margin-top: 28px; display: flex; gap: 22px; align-items: center; padding-top: 18px; border-top: 1.5px solid var(--drop-soft); }
+  .marks .tick { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--right); color: var(--right); display: grid; place-items: center; font-weight: 900; font-size: 22px; transform: rotate(-8deg); }
+  .marks p { font-size: 16px; color: #3a3f55; line-height: 1.4; }
+  .marks b { color: var(--navy); }
+  .rank { margin-top: 26px; display: grid; grid-template-columns: repeat(18, 1fr); gap: 5px; }
+  .rank i { height: 12px; border: 1.5px solid var(--drop-soft); border-radius: 3px; }
+  .rank i.f { background: var(--navy); border-color: var(--navy); }
+  .ranklbl { margin-top: 8px; display: flex; justify-content: space-between; color: var(--drop); font-size: 12px; font-weight: 700; font-stretch: 85%; }
+  nav { position: absolute; right: 36px; top: -1px; transform: translateY(-100%); display: flex; gap: 26px; padding-bottom: 6px; font-weight: 700; font-size: 14px; color: var(--navy); }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="track"></div>
+  <div class="frame">
+    <nav><span>How it works</span><span>Levels</span><span>Prices</span><span>Help</span></nav>
+    <div class="strip">
+      <div class="cell"><div class="val brand">sandipani</div></div>
+      <div class="cell">Roll no.<div class="val"><span class="box">0</span><span class="box">4</span><span class="box">2</span></div></div>
+      <div class="cell">Level<div class="val">CA Foundation</div></div>
+      <div class="cell">Time left<div class="val">00:24</div></div>
+    </div>
+    <div class="body">
+      <div class="left">
+        <h1>Shade the right bubble. Watch your rank rise.</h1>
+        <p class="lede">Daily ICAN practice that feels like a game: real questions in Nepal's own context, marked the moment you check, with an Elo rank that climbs as you improve.</p>
+        <div class="submit"><a>Get Sandipani for Android</a><span>3 days free on every level</span></div>
+      </div>
+      <div class="right">
+        <div class="qhead"><span>Q. 1 · Assurance and IS</span><span>1 mark</span></div>
+        <p class="stem">Which Nepal Standard on Auditing sets out the overall objectives of the independent auditor?</p>
+        <div class="bubbles">
+          <div class="b"><i>A</i>NSA 320</div>
+          <div class="b on"><i>B</i>NSA 200</div>
+          <div class="b"><i>C</i>NSA 240</div>
+          <div class="b"><i>D</i>NSA 300</div>
+        </div>
+        <div class="marks"><div class="tick">✓</div><p><b>Right. +18 Elo.</b> NSA 200 covers the overall objectives of the independent auditor and the conduct of an audit.</p></div>
+        <div class="rank"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ranklbl"><span>Coal</span><span>Emerald · 5 of 18</span><span>Sandipani</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

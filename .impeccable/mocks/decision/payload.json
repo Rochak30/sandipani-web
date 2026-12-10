@@ -1,0 +1,49 @@
+{
+  "title": "Sandipani's home page: pick how it opens",
+  "question": "All three use the app's own colours, font and wordmark; only the opening layout differs. Pick the one that feels most like Sandipani to a student.",
+  "options": [
+    {
+      "id": "level-first",
+      "kind": "assigned",
+      "kicker": "THE ROLL",
+      "label": "Pick your level",
+      "lineage": "The survey's level grid, the first choice every student makes in the app",
+      "thesis": "The page opens on the six ICAN levels, and tapping a student's level fills in what Sandipani has for it.",
+      "palette": ["#ECEBF6", "#FCFBFF", "#1A1B2E", "#6D5BA6", "#C43D7E", "#FFD6C9"],
+      "materials": ["raised level tiles on a lip", "stage bars", "Cormorant wordmark"],
+      "viewport": "The wordmark and a one-line promise over a 3 by 2 grid of raised level tiles; the picked level shows its papers, question count, price and Get the app.",
+      "risk": "A student unsure of their level's exact name may stall on the first tap, so it needs a gentle 'Not sure?' line.",
+      "html": ".impeccable/mocks/decision/level-first.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "exam-path",
+      "kind": "dealt",
+      "label": "Count back from your exam",
+      "lineage": "The Sprint calendar path in the app",
+      "thesis": "The page starts from the exam date and draws the path of practice days back to today.",
+      "palette": ["#1A1B2E", "#42426F", "#6D5BA6", "#F08ABA", "#FFD6C9", "#E9A23B"],
+      "materials": ["dusk-night ground with a purple glow", "day dots on a path", "gold check days"],
+      "viewport": "On the night-blue ground, 'Your exam is in 42 days' over a winding path of day dots with gold check days; Get the app sits under it.",
+      "risk": "Sprints are Premium after the trial, so leading with them can oversell the free plan.",
+      "html": ".impeccable/mocks/decision/exam-path.html",
+      "htmlFrame": "390x844"
+    },
+    {
+      "id": "results-page",
+      "kind": "dealt",
+      "label": "The page is a Results screen",
+      "lineage": "The app's Results screen after a session",
+      "thesis": "The page reads like the screen after a session: a ring, what changed, and what to do next.",
+      "palette": ["#ECEBF6", "#FCFBFF", "#1A1B2E", "#6D5BA6", "#16704B", "#E9A23B"],
+      "materials": ["accuracy ring", "count-up change tiles", "raised What next card"],
+      "viewport": "A big '8 of 10' ring over tiles for Elo, mastery, streak and credits, each one explaining a feature; 'What next' is Get the app.",
+      "risk": "It shows rewards before a single question, and its numbers are samples that have to say so.",
+      "html": ".impeccable/mocks/decision/results-page.html",
+      "htmlFrame": "390x844"
+    }
+  ],
+  "reroll": true,
+  "steer": true,
+  "buildPath": { "value": "code" }
+}

@@ -1,0 +1,926 @@
+@import 'tailwindcss';
+
+/* ── The patro ────────────────────────────────────────────────────────────────
+   The site is a Nepali wall calendar (the owner's pick, 2026-11-22): white
+   calendar paper hung on a warm wall, a printed ochre header band, black
+   ink, Saturdays and holidays in patro red, today ringed in blue, Sprint checks
+   as gold diamonds, and one red ballpoint that circles, ticks and crosses.
+   Every text pairing reads at 4.5:1 or better on the surface it sits on. */
+:root {
+  --wall: #f1ede4;
+  --paper: #ffffff;
+  --paper-2: #f8f6f1;
+  --ink: #121212;
+  --ink-2: #3b3b3b;
+  --muted: #666666;
+  --rule: #e7e1d4;
+  --rule-2: #d8d0bf;
+  --red: #e03131;
+  --red-text: #c92a2a;
+  --red-deep: #9e1d1d;
+  --red-soft: #fdecec;
+  --pen: #d42222;
+  --blue: #1c4e9c;
+  --blue-soft: #eef3fc;
+  --gold: #d9a441;
+  --gold-hi: #f0d283;
+  --gold-lo: #b9822a;
+  --gold-ink: #3a2400;
+  --gold-text: #8a5a00;
+  --green: #1f7a4d;
+  --green-soft: #e8f5ee;
+  --shadow-sheet: 0 1px 0 rgb(18 18 18 / 0.04), 0 22px 44px -24px rgb(58 36 0 / 0.32);
+  --shadow-lift: 0 30px 60px -30px rgb(58 36 0 / 0.45);
+  /* Pressables lift off the paper on a soft shadow and settle into it when pressed. */
+  --press-red: 0 3px 8px -2px rgb(158 29 29 / 0.45), 0 14px 26px -14px rgb(158 29 29 / 0.6);
+  --press-red-down: 0 1px 3px rgb(158 29 29 / 0.45);
+  --press-paper: 0 2px 6px -1px rgb(18 18 18 / 0.2), 0 10px 20px -12px rgb(18 18 18 / 0.32);
+  --press-paper-down: 0 1px 2px rgb(18 18 18 / 0.25);
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+  --rhythm: clamp(76px, 10vw, 136px);
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-wall: var(--wall);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-rule-2: var(--rule-2);
+  --color-red: var(--red);
+  --color-red-text: var(--red-text);
+  --color-red-deep: var(--red-deep);
+  --color-red-soft: var(--red-soft);
+  --color-pen: var(--pen);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-gold: var(--gold);
+  --color-gold-hi: var(--gold-hi);
+  --color-gold-lo: var(--gold-lo);
+  --color-gold-ink: var(--gold-ink);
+  --color-gold-text: var(--gold-text);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
+  /* Older names still used by the read pages, mapped onto the patro's inks. */
+  --color-surface: var(--paper);
+  --color-surface-2: var(--paper-2);
+  --color-hairline: var(--rule);
+  --color-line: var(--rule);
+  --color-edge: var(--ink);
+  --color-primary: var(--red);
+  --color-primary-text: var(--blue);
+  --color-on-primary: #ffffff;
+  --color-soft: var(--blue-soft);
+  --color-accent-text: var(--red-text);
+  --color-success: var(--green);
+  --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-deva: var(--font-mukta), var(--font-schibsted), 'Noto Sans Devanagari', sans-serif;
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* ── Browser surfaces, in the patro's inks ────────────────────────────────── */
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  scrollbar-color: var(--rule-2) var(--paper);
+  background: var(--paper);
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+::selection {
+  background: var(--gold-hi);
+  color: var(--ink);
+}
+input,
+textarea {
+  caret-color: var(--red);
+  accent-color: var(--red);
+}
+/* A ring in today blue that follows each element's own corners. */
+:focus-visible {
+  outline: 2.5px solid var(--blue);
+  outline-offset: 3px;
+}
+a {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1.5px;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
+/* ── Shared pieces ────────────────────────────────────────────────────────── */
+
+/* Numbers that count or tick never jiggle. */
+@utility num {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* Devanagari, as the patro prints it: Mukta ExtraBold. */
+@utility deva {
+  font-family: var(--font-deva);
+  font-weight: 800;
+}
+
+/* The page's side gutters and widest line. */
+@utility shell {
+  width: 100%;
+  max-width: 1720px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 3.4vw, 64px);
+}
+
+/* A hung sheet fills the screen, leaving only a thin frame of wall around it. */
+@utility wall-frame {
+  width: 100%;
+  max-width: 1960px;
+  margin-inline: auto;
+  padding-inline: clamp(8px, 1.5vw, 28px);
+}
+
+/* A calendar sheet: white paper on a hairline, with a soft fall of shadow. */
+@utility sheet {
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--rule), var(--shadow-sheet);
+}
+
+/* The section rhythm: one measure, every seam. */
+@utility rhythm {
+  padding-block: var(--rhythm);
+}
+
+/* The main action: patro red on its own darker lip, pressing down into it. */
+@utility btn-red {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--red);
+  color: #ffffff;
+  font-weight: 800;
+  border-radius: 10px;
+  box-shadow: var(--press-red);
+  transition:
+    transform 140ms var(--ease-out-strong),
+    box-shadow 140ms var(--ease-out-strong),
+    background-color 140ms var(--ease-out-strong);
+  &:hover {
+    background: #d02a2a;
+    transform: translateY(-1px);
+  }
+  &:active {
+    transform: translateY(2px);
+    box-shadow: var(--press-red-down);
+  }
+}
+
+/* The second action: white paper outlined in ink, on an ink lip. */
+@utility btn-paper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: var(--press-paper);
+  transition:
+    transform 140ms var(--ease-out-strong),
+    box-shadow 140ms var(--ease-out-strong),
+    background-color 140ms var(--ease-out-strong);
+  &:hover {
+    background: var(--paper-2);
+    transform: translateY(-1px);
+  }
+  &:active {
+    transform: translateY(2px);
+    box-shadow: var(--press-paper-down);
+  }
+}
+
+/* The read pages' older piece names, in the patro's material. */
+@utility card {
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+}
+@utility btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--red);
+  color: #ffffff;
+  font-weight: 800;
+  border-radius: 10px;
+  box-shadow: var(--press-red);
+  transition:
+    transform 140ms var(--ease-out-strong),
+    box-shadow 140ms var(--ease-out-strong);
+  &:active {
+    transform: translateY(2px);
+    box-shadow: var(--press-red-down);
+  }
+}
+@utility btn-quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: var(--press-paper);
+  transition:
+    transform 140ms var(--ease-out-strong),
+    box-shadow 140ms var(--ease-out-strong);
+  &:active {
+    transform: translateY(2px);
+    box-shadow: var(--press-paper-down);
+  }
+}
+
+/* A small choice chip (exam in 30 days, a level, a paper). */
+@utility chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding-inline: 14px;
+  border: 1.5px solid var(--rule-2);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-2);
+  font-weight: 700;
+  font-size: 15px;
+  transition:
+    border-color 140ms var(--ease-out-strong),
+    background-color 140ms var(--ease-out-strong),
+    color 140ms var(--ease-out-strong);
+  &:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  &[aria-pressed='true'],
+  &[aria-selected='true'] {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+  }
+}
+
+/* The header band, printed in ochre ink as a bank patro prints it: flat colour
+   with a darker rule under it. */
+.foil {
+  background: var(--gold);
+  color: var(--gold-ink);
+}
+
+/* The red ballpoint: anything it draws traces itself in once. */
+.pen-stroke {
+  fill: none;
+  stroke: var(--pen);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pen-draw {
+  stroke-dasharray: var(--len, 400);
+  stroke-dashoffset: var(--len, 400);
+  animation: pen-draw var(--pen-ms, 700ms) cubic-bezier(0.55, 0.1, 0.25, 1) var(--pen-delay, 0ms) forwards;
+}
+@keyframes pen-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* A right answer pops; a wrong one shakes. */
+.answer-pop {
+  animation: answer-pop 380ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes answer-pop {
+  40% {
+    transform: scale(1.03);
+  }
+}
+.answer-shake {
+  animation: answer-shake 380ms var(--ease-out-strong);
+}
+@keyframes answer-shake {
+  20% {
+    transform: translateX(-6px);
+  }
+  45% {
+    transform: translateX(5px);
+  }
+  70% {
+    transform: translateX(-3px);
+  }
+}
+.rise-in {
+  animation: rise-in 320ms var(--ease-out-strong) both;
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pen-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .answer-pop,
+  .answer-shake,
+  .rise-in {
+    animation: none;
+  }
+}
+
+/* ── Read pages: set like the notes printed on a patro's back ─────────────── */
+.prose-sandipani {
+  max-width: 68ch;
+  color: var(--ink-2);
+  font-size: 17px;
+  line-height: 1.65;
+}
+.prose-sandipani h2 {
+  margin-top: 2.4em;
+  margin-bottom: 0.55em;
+  color: var(--ink);
+  font-size: 1.4em;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 96px;
+}
+.prose-sandipani h3 {
+  margin-top: 1.7em;
+  margin-bottom: 0.4em;
+  color: var(--ink);
+  font-size: 1.08em;
+  font-weight: 800;
+}
+.prose-sandipani p,
+.prose-sandipani ul,
+.prose-sandipani ol {
+  margin-top: 0.85em;
+}
+.prose-sandipani ul {
+  padding-left: 1.2em;
+  list-style: disc;
+}
+.prose-sandipani ol {
+  padding-left: 1.3em;
+  list-style: decimal;
+}
+.prose-sandipani li {
+  margin-top: 0.4em;
+  padding-left: 0.2em;
+}
+.prose-sandipani li::marker {
+  color: var(--red-text);
+  font-weight: 700;
+}
+.prose-sandipani strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+.prose-sandipani a {
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+}
+.prose-sandipani table {
+  width: 100%;
+  margin-top: 1em;
+  border-collapse: collapse;
+  font-size: 0.94em;
+}
+.prose-sandipani th,
+.prose-sandipani td {
+  padding: 0.7em 0.9em 0.7em 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.prose-sandipani th {
+  color: var(--ink);
+  font-weight: 800;
+  border-bottom: 2px solid var(--ink);
+}
+
+/* ── The patro's own motion ───────────────────────────────────────────────── */
+
+/* A month page flips down from the binding when the patro turns to it. */
+.patro-flip-in {
+  animation: patro-flip-in 620ms var(--ease-out-strong) both;
+  backface-visibility: hidden;
+}
+@keyframes patro-flip-in {
+  from {
+    opacity: 0.2;
+    transform: rotateX(-82deg);
+  }
+  60% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .patro-flip-in {
+    animation: none;
+  }
+}
+
+/* A red button that can't act yet goes quiet: plain paper, muted ink. */
+.btn-red:disabled {
+  background: var(--paper-2);
+  color: var(--muted);
+  box-shadow: none;
+  transform: none;
+  outline: 1.5px solid var(--rule-2);
+  outline-offset: -1.5px;
+  cursor: not-allowed;
+}
+
+/* Paper buttons that can't act yet go quiet and flat. */
+.btn-paper:disabled {
+  opacity: 0.35;
+  box-shadow: none;
+  transform: none;
+  cursor: not-allowed;
+}
+
+/* The row of punched holes along the top of the sheet, where it hangs. The
+   holes show the wall through the printed band. */
+.binding {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  top: 7px;
+  height: 10px;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 50% 50%, var(--wall) 0 3px, rgb(58 36 0 / 0.45) 3.3px 4px, transparent 4.3px);
+  background-size: 20px 10px;
+  background-repeat: space no-repeat;
+  background-position: center;
+  z-index: 50;
+}
+
+/* Today's box: it floats and wiggles to be opened, shakes, then the lid flies. */
+.box-idle {
+  animation:
+    box-float 3.2s ease-in-out infinite,
+    box-wiggle 4.6s ease-in-out 1.2s infinite;
+  transform-origin: 50% 90%;
+}
+@keyframes box-float {
+  50% {
+    translate: 0 -7px;
+  }
+}
+@keyframes box-wiggle {
+  0%,
+  82%,
+  100% {
+    rotate: 0deg;
+  }
+  86% {
+    rotate: -5deg;
+  }
+  90% {
+    rotate: 4deg;
+  }
+  94% {
+    rotate: -2deg;
+  }
+}
+.box-shake {
+  animation: box-shake 560ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  transform-origin: 50% 90%;
+}
+@keyframes box-shake {
+  15%,
+  45%,
+  75% {
+    rotate: -7deg;
+    translate: -3px 0;
+  }
+  30%,
+  60%,
+  90% {
+    rotate: 7deg;
+    translate: 3px 0;
+  }
+}
+.lid-open {
+  animation: lid-open 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes lid-open {
+  to {
+    transform: translate(26px, -58px) rotate(24deg);
+  }
+}
+.pick-in {
+  animation: pick-in 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes pick-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(10px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .box-idle,
+  .box-shake,
+  .pick-in {
+    animation: none;
+  }
+  .lid-open {
+    animation: none;
+    transform: translate(26px, -58px) rotate(24deg);
+  }
+}
+
+/* ══ Motion ═══════════════════════════════════════════════════════════════════
+   Rich but tasteful (the owner, 2026-11-22). Everything below runs only when the
+   gate in lib/motion.ts says [data-motion='rich'] and the visitor hasn't asked
+   for reduced motion; scroll-linked parts also need the browser's own
+   scroll-driven animations (@supports). Anywhere else the page is simply still,
+   and nothing is ever hidden that a still page would show. Transform, opacity
+   and clip-path only. */
+:root {
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out-strong: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* The reading-progress line in the patro's red pen. */
+.scroll-pen {
+  display: none;
+}
+
+/* A heading's printed rule, as a line that can be drawn. */
+.section-rule {
+  position: relative;
+}
+.section-rule::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--ink);
+  transform-origin: 0 50%;
+}
+
+/* A pen mark that draws itself once, when it comes into view (motion-root adds pen-draw). */
+[data-motion='rich'] [data-pen-on-view]:not(.pen-draw) {
+  stroke-dasharray: var(--len, 900);
+  stroke-dashoffset: var(--len, 900);
+}
+
+/* Header links underline themselves on hover. */
+.link-draw {
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
+  transition: background-size 240ms var(--ease-out-strong);
+}
+@media (hover: hover) and (pointer: fine) {
+  .link-draw:hover {
+    background-size: 100% 2px;
+  }
+}
+.link-draw:focus-visible {
+  background-size: 100% 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .link-draw {
+    transition: none;
+  }
+}
+
+/* Headlines that GSAP splits into lines keep their spacing while masked. */
+.split-line {
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* ── The hero's one authored moment, on load ─────────────────────────────── */
+  /* Once per visit, on the home page only (the gate sets data-intro). */
+  [data-motion='rich'][data-intro='first'] .intro-band {
+    animation: intro-band 420ms var(--ease-out-strong) both;
+  }
+  [data-motion='rich'][data-intro='first'] .intro-ink {
+    animation: intro-ink 600ms var(--ease-out-strong) 80ms both;
+  }
+  [data-motion='rich'][data-intro='first'] .intro-rise {
+    animation: intro-rise 420ms var(--ease-out-strong) var(--rise-delay, 300ms) both;
+  }
+  /* Calendar days print in as a diagonal wave (--w = row + column). */
+  [data-motion='rich'][data-intro='first'] .patro-print > [role='listitem'],
+  [data-motion='rich'][data-intro='first'] .patro-print > [role='presentation'] {
+    animation: cell-print 340ms var(--ease-out-strong) calc(200ms + var(--w, 0) * 18ms) both;
+  }
+  /* The hero's mouse tilt (only where there is a real pointer). */
+  @media (hover: hover) and (pointer: fine) {
+    [data-motion='rich'] .tilt-leaf {
+      transform: perspective(900px) rotateX(calc(var(--my, 0) * -5deg)) rotateY(calc(var(--mx, 0) * 7deg));
+      transition: transform 260ms var(--ease-out-strong);
+    }
+  }
+
+  /* Today's box: sparkles twinkle around it while it waits, its shadow breathes. */
+  [data-motion='rich'] .sparkle {
+    animation: sparkle 2.6s ease-in-out var(--d, 0s) infinite;
+  }
+  [data-motion='rich'] .box-idle .box-shadow {
+    animation: box-shadow 3.2s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  /* A torn leaf's successor lifts up off the pad. */
+  [data-motion='rich'] .leaf-lift {
+    animation: leaf-lift 420ms var(--ease-spring) both;
+  }
+
+  /* ── Scroll-linked, where the browser can do it itself ───────────────────── */
+  @supports (animation-timeline: view()) {
+    [data-motion='rich'] .scroll-pen {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 3px;
+      z-index: 70;
+      pointer-events: none;
+      background: var(--pen);
+      transform-origin: 0 50%;
+      animation: scroll-pen linear both;
+      animation-timeline: scroll(root);
+    }
+    [data-motion='rich'] .section-rule::before {
+      animation: rule-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 90%;
+    }
+    /* Ranks light up in a wave from Coal upward. */
+    [data-motion='rich'] .sr-wave {
+      view-timeline-name: --ranks;
+    }
+    [data-motion='rich'] .sr-wave > * > svg:first-child {
+      animation: sr-light linear both;
+      animation-timeline: --ranks;
+      animation-range: entry calc(var(--i, 0) * 3%) cover calc(20% + var(--i, 0) * 3%);
+    }
+    /* The sticky phone turns a little as the modes go by. */
+    [data-motion='rich'] .modes-timeline {
+      view-timeline-name: --modes;
+    }
+    [data-motion='rich'] .sr-turn {
+      animation: sr-turn linear both;
+      animation-timeline: --modes;
+      animation-range: cover 10% cover 90%;
+    }
+    /* The red band wipes up into place; the QR card swings in. */
+    [data-motion='rich'] .sr-wipe {
+      animation: sr-wipe linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+    [data-motion='rich'] .sr-swing {
+      animation: sr-swing linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 40%;
+    }
+    /* The tear-off pad's leaves fan into a stack. */
+    [data-motion='rich'] .sr-fan {
+      animation: sr-fan linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 35%;
+    }
+  }
+}
+
+@keyframes intro-band {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+@keyframes intro-ink {
+  from {
+    transform: translateY(0.18em);
+  }
+}
+@keyframes intro-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+@keyframes cell-print {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+}
+@keyframes sparkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.4) rotate(0deg);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1) rotate(45deg);
+  }
+}
+@keyframes box-shadow {
+  50% {
+    transform: scaleX(0.82);
+    opacity: 0.7;
+  }
+}
+@keyframes leaf-lift {
+  from {
+    transform: translateY(6px) scale(0.975);
+  }
+}
+@keyframes scroll-pen {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes sr-light {
+  from {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sr-turn {
+  from {
+    transform: perspective(1400px) rotateY(-9deg) rotateX(3deg);
+  }
+  50% {
+    transform: perspective(1400px) rotateY(0deg) rotateX(0deg);
+  }
+  to {
+    transform: perspective(1400px) rotateY(9deg) rotateX(-3deg);
+  }
+}
+@keyframes sr-wipe {
+  from {
+    clip-path: inset(18% 0 0 0 round 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes sr-swing {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(-38deg) rotateZ(6deg) translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sr-fan {
+  from {
+    transform: translateY(40px) rotate(-6deg);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Moving between pages: the header band stays put and the sheet turns like a
+   page (browsers that support it; elsewhere pages just load). */
+@view-transition {
+  navigation: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+::view-transition-old(root) {
+  animation: vt-out 260ms var(--ease-in-out-strong) both;
+}
+::view-transition-new(root) {
+  animation: vt-in 360ms var(--ease-out-strong) both;
+}
+@keyframes vt-out {
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+/* Switching a level slides just its section, like a phone's paged view: the
+   tabs and search stay still; inside the section's frame the old level slides
+   out as the new one slides in beside it, left going forward through the levels
+   and right going back. Only under the rich-motion gate (the leaving copy isn't
+   rendered otherwise). */
+.page-stack {
+  --slide: 440ms cubic-bezier(0.32, 0.72, 0, 1);
+  display: grid;
+  overflow: clip;
+}
+.page-stack > * {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+.page-in,
+.page-out {
+  background: var(--paper);
+  animation: var(--slide) both;
+  will-change: transform;
+}
+.page-out {
+  pointer-events: none;
+}
+.page-in--next {
+  animation-name: slide-in-from-right;
+}
+.page-out--next {
+  animation-name: slide-out-to-left;
+}
+.page-in--back {
+  animation-name: slide-in-from-left;
+}
+.page-out--back {
+  animation-name: slide-out-to-right;
+}
+@keyframes slide-in-from-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes slide-out-to-left {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@keyframes slide-in-from-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+@keyframes slide-out-to-right {
+  to {
+    transform: translateX(100%);
+  }
+}

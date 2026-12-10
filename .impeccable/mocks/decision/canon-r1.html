@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Category standard · Sandipani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; }
+  body { font-family: 'Figtree', system-ui, sans-serif; background: #fff; color: #0f172a; }
+  header { height: 84px; display: flex; align-items: center; justify-content: space-between; padding: 0 80px; }
+  .logo { font-weight: 800; font-size: 24px; display: flex; gap: 10px; align-items: center; }
+  .logo i { width: 28px; height: 28px; border-radius: 8px; background: #5b5bf7; display: block; }
+  nav { display: flex; gap: 32px; font-weight: 600; color: #475569; }
+  .btn { height: 52px; padding: 0 26px; border-radius: 999px; background: #5b5bf7; color: #fff; font-weight: 700; display: inline-flex; align-items: center; box-shadow: 0 10px 24px -10px #5b5bf7; }
+  .btn.ghost { background: #fff; color: #0f172a; border: 1.5px solid #e2e8f0; box-shadow: none; }
+  .btn.sm { height: 42px; padding: 0 18px; font-size: 15px; }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; padding: 40px 80px 0; align-items: center; }
+  .pill { display: inline-flex; gap: 8px; align-items: center; padding: 6px 14px; border-radius: 999px; background: #eef2ff; color: #4338ca; font-weight: 600; font-size: 14px; }
+  h1 { margin-top: 22px; font-size: 72px; line-height: 1.02; letter-spacing: -.035em; font-weight: 800; }
+  .lede { margin-top: 22px; font-size: 20px; line-height: 1.55; color: #475569; max-width: 560px; }
+  .ctas { margin-top: 32px; display: flex; gap: 14px; }
+  .fine { margin-top: 16px; color: #64748b; font-size: 15px; }
+  .stage { position: relative; height: 640px; display: grid; place-items: center; }
+  .blob { position: absolute; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #c7d2fe, #a5b4fc 40%, #e0e7ff 70%, transparent 71%); }
+  .phone { position: relative; width: 300px; height: 610px; border-radius: 44px; background: #0f172a; padding: 12px; box-shadow: 0 40px 80px -30px rgb(15 23 42 / .5); }
+  .screen { height: 100%; border-radius: 34px; background: #f6f5ff; padding: 28px 18px; display: grid; gap: 12px; align-content: start; }
+  .card { border-radius: 16px; background: #fff; padding: 16px; box-shadow: 0 1px 2px rgb(0 0 0 / .06); }
+  .bar { height: 10px; border-radius: 6px; background: #e2e8f0; margin-top: 8px; }
+  .bar.b { background: #5b5bf7; width: 70%; }
+  .feat { position: absolute; left: 80px; right: 80px; bottom: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .f { border: 1px solid #e2e8f0; border-radius: 18px; padding: 18px 20px; display: flex; gap: 14px; align-items: center; background: #fff; }
+  .f i { width: 40px; height: 40px; border-radius: 12px; background: #eef2ff; display: block; flex: none; }
+  .f b { display: block; font-size: 16px; }
+  .f span { color: #64748b; font-size: 14px; }
+</style>
+</head>
+<body>
+<header><div class="logo"><i></i>Sandipani</div><nav><span>How it works</span><span>Levels</span><span>Prices</span><span>Help</span></nav><span class="btn sm">Get the app</span></header>
+<section class="hero">
+  <div>
+    <span class="pill">For every ICAN level</span>
+    <h1>ICAN exam practice that feels like a game.</h1>
+    <p class="lede">Real questions in Nepal's context, an Elo rank that climbs as you improve, and a study plan counted back from your exam.</p>
+    <div class="ctas"><span class="btn">Get Sandipani for Android</span><span class="btn ghost">See how it works</span></div>
+    <p class="fine">3 days free on every level · No payment details asked</p>
+  </div>
+  <div class="stage"><div class="blob"></div>
+    <div class="phone"><div class="screen">
+      <div class="card"><b>Today's pick</b><div class="bar"></div><div class="bar b"></div></div>
+      <div class="card"><b>Your progress</b><div class="bar b"></div><div class="bar"></div></div>
+      <div class="card"><b>Quests</b><div class="bar"></div><div class="bar"></div></div>
+    </div></div>
+  </div>
+</section>
+<div class="feat">
+  <div class="f"><i></i><div><b>Four ways to practice</b><span>Zen, Beat the Clock, Mistakes, Heavyweight</span></div></div>
+  <div class="f"><i></i><div><b>An 18-rank ladder</b><span>Climb from Coal to Sandipani</span></div></div>
+  <div class="f"><i></i><div><b>Plans to exam day</b><span>Mastery Sprints from your date</span></div></div>
+</div>
+</body>
+</html>

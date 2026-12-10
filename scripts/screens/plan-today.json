@@ -1,0 +1,15 @@
+{"out": "today", "profile": "prof-today", "clickWait": 900, "motion": true, "steps": [
+ ["seedfile", "student-after-days.json"], ["clock", 0, 1, 18], ["go", "/", 4500],
+ ["shot", "home"], ["scroll", 640], ["shot", "home-2"], ["scroll", -2000],
+ ["rec", "box-open"], ["click", "Open today’s box"], ["wait", 4200], ["recstop"], ["shot", "box-opened"],
+ ["click", "Practice", true], ["wait", 600], ["shot", "practice"],
+ ["click", "Assurance and Information Systems"], ["wait", 900], ["shot", "subject"],
+ ["click", "The Concept of Assurance"], ["wait", 1200], ["shot", "topic"],
+ ["click", "Zen"], ["wait", 1800], ["shot", "q-fresh"],
+ ["rec", "answer-right"], ["answer1"], ["wait", 2600], ["recstop"], ["shot", "q-right"], ["scroll", 500], ["shot", "q-right-why"],
+ ["click", "Continue", true], ["wait", 800], ["answer1", "miss"], ["wait", 1500], ["shot", "q-wrong"],
+ ["click", "Continue", true], ["answer1"], ["click", "Continue", true], ["answer1"], ["click", "Continue", true], ["answer1"], ["click", "Continue", true], ["answer1"], ["click", "Continue", true], ["answer1"], ["wait", 600],
+ ["click", "Leave session"], ["wait", 800], ["click", "End session", true], ["wait", 1800], ["shot", "summary"],
+ ["rec", "results"], ["click", "See full results"], ["wait", 4500], ["recstop"], ["shot", "results"], ["scroll", 520], ["shot", "results-2"],
+ ["dump", "student-after-today.json"], ["text", 500]
+]}

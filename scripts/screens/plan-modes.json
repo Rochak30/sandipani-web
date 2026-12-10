@@ -1,0 +1,8 @@
+{"out": "modes", "profile": "prof-modes", "clickWait": 900, "motion": true, "steps": [
+ ["seedfile", "student-after-today.json"], ["clock", 0, 1, 19], ["go", "/", 4500],
+ ["click", "Mistake Book"], ["wait", 2000], ["shot", "mistakes"],
+ ["go", "/", 3500], ["click", "Practice", true], ["click", "Law and Taxation"], ["click", "Labour Act, 2074"], ["wait", 900], ["click", "Beat the Clock"], ["wait", 2200], ["shot", "btc-question"],
+ ["rec", "btc"], ["answer1"], ["wait", 2200], ["recstop"], ["shot", "btc-answered"],
+ ["go", "/", 3500], ["click", "Practice", true], ["click", "Assurance and Information Systems"], ["click", "Professional Ethics"], ["wait", 900], ["click", "Heavyweight"], ["wait", 2200], ["shot", "heavy-question"],
+ ["go", "/", 3500], ["click", "Profile"], ["wait", 2200], ["shot", "profile"]
+]}

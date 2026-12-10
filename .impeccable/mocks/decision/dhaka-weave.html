@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhaka Weave · Sandipani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<style>
+  :root { --crimson: #c8102e; --crimson-deep: #8f0b20; --black: #111111; --cotton: #fafaf8; --mustard: #e7a614; --green: #11875d; --blue: #2a4fd6; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; }
+  body { font-family: 'Hanken Grotesk', system-ui, sans-serif; background: var(--cotton); color: var(--black); position: relative; }
+  .band { position: absolute; left: 0; right: 0; top: 0; height: 104px; background: var(--crimson); }
+  .band canvas { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 36px; image-rendering: pixelated; }
+  header { position: absolute; left: 64px; right: 64px; top: 0; height: 68px; display: flex; align-items: center; justify-content: space-between; color: #fff; z-index: 3; }
+  .mark { display: flex; align-items: center; gap: 12px; font-family: 'Bricolage Grotesque'; font-weight: 800; font-size: 28px; letter-spacing: -.02em; }
+  .mark canvas { width: 28px; height: 28px; image-rendering: pixelated; }
+  nav { display: flex; gap: 34px; font-weight: 600; font-size: 16px; }
+  .get { height: 44px; padding: 0 18px; border-radius: 6px; background: #fff; color: var(--crimson-deep); font-weight: 700; display: grid; place-items: center; box-shadow: 0 3px 0 var(--crimson-deep); }
+  .warp { position: absolute; left: 92px; top: 104px; bottom: 0; width: 2px; background: repeating-linear-gradient(180deg, var(--black) 0 10px, transparent 10px 16px); opacity: .5; }
+  .copy { position: absolute; left: 132px; top: 168px; width: 640px; }
+  h1 { font-family: 'Bricolage Grotesque'; font-weight: 800; font-stretch: 85%; font-size: 104px; line-height: .9; letter-spacing: -.02em; text-wrap: balance; }
+  .lede { margin-top: 28px; font-size: 21px; line-height: 1.5; color: #33333a; max-width: 560px; }
+  .cta { margin-top: 36px; display: flex; gap: 20px; align-items: center; }
+  .btn { height: 58px; padding: 0 28px; border-radius: 6px; background: var(--crimson); color: #fff; font-weight: 700; font-size: 18px; display: inline-flex; align-items: center; box-shadow: 0 5px 0 var(--crimson-deep); position: relative; overflow: hidden; }
+  .btn::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--mustard) 0 6px, #fff 6px 12px, var(--black) 12px 18px, #fff 18px 24px); }
+  .cta small { font-size: 15px; color: #55555e; line-height: 1.4; }
+  .cloth { position: absolute; left: 836px; top: 150px; }
+  .cloth canvas { width: 420px; height: 400px; image-rendering: pixelated; display: block; box-shadow: 0 30px 60px -30px rgb(17 17 17 / .45); }
+  .legend { margin-top: 12px; display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #44444c; width: 420px; }
+  .legend b { color: var(--green); }
+  .q { position: absolute; left: 796px; top: 618px; width: 500px; background: #fff; border: 1.5px solid #e3e1da; border-radius: 10px; padding: 18px 20px; box-shadow: 0 20px 40px -24px rgb(17 17 17 / .4); }
+  .q .meta { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: var(--crimson); }
+  .q h3 { margin-top: 8px; font-size: 19px; line-height: 1.3; font-weight: 700; }
+  .opts { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .opt { height: 42px; border: 1.5px solid #d9d6cc; border-radius: 6px; display: flex; align-items: center; gap: 10px; padding: 0 12px; font-weight: 600; }
+  .opt i { width: 14px; height: 14px; border: 2px solid #9b9890; transform: rotate(45deg); }
+  .opt.on { border-color: var(--crimson); background: #fff3f4; }
+  .opt.on i { background: var(--crimson); border-color: var(--crimson); }
+  .q .row { margin-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #55555e; font-weight: 600; }
+  .q .check { height: 40px; padding: 0 20px; border-radius: 6px; background: var(--black); color: #fff; display: grid; place-items: center; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="band"><canvas id="band" width="360" height="9"></canvas></div>
+<header>
+  <div class="mark"><canvas id="mark" width="7" height="7"></canvas>sandipani</div>
+  <nav><span>How it works</span><span>Levels</span><span>Prices</span><span>Help</span></nav>
+  <span class="get">Get the app</span>
+</header>
+<div class="warp"></div>
+<section class="copy">
+  <h1>Every answer adds a thread.</h1>
+  <p class="lede">Daily ICAN practice that feels like a game. Each question you answer weaves into your cloth; finish a topic's pattern and it's mastered. Real questions, Nepal's own context, every level.</p>
+  <div class="cta"><span class="btn">Get Sandipani for Android</span><small>3 days free on every level.<br>No payment details asked.</small></div>
+</section>
+<div class="cloth">
+  <canvas id="cloth" width="42" height="40"></canvas>
+  <div class="legend"><span>The Concept of Assurance · your last 40 answers</span><span><b>34 right · 85% mastered</b></span></div>
+</div>
+<aside class="q">
+  <div class="meta"><span>Assurance and IS · CA Foundation</span><span>Next thread</span></div>
+  <h3>Which Nepal Standard on Auditing sets out the overall objectives of the independent auditor?</h3>
+  <div class="opts"><div class="opt"><i></i>NSA 320</div><div class="opt on"><i></i>NSA 200</div><div class="opt"><i></i>NSA 240</div><div class="opt"><i></i>NSA 300</div></div>
+  <div class="row"><span>Check it and a new row weaves in</span><span class="check">Check</span></div>
+</aside>
+<script>
+  const C = { crimson: '#c8102e', black: '#111111', white: '#fafaf8', mustard: '#e7a614', green: '#11875d', blue: '#2a4fd6' };
+  function motif(x, y, period) {
+    const px = ((x % period) + period) % period, py = ((y % period) + period) % period;
+    const h = period / 2, d = Math.abs(px - h) + Math.abs(py - h);
+    if (d <= 1) return C.mustard; if (d === 2) return C.crimson; if (d === 3) return C.white; if (d === 4) return C.black;
+    if (d === 5) return C.crimson; if (d === 6) return C.green; if (d === 7) return C.white; if (d >= h + 1) return (px % 4 === 0 && py % 4 === 0) ? C.black : C.white; return C.white;
+  }
+  // the band: a Dhaka border along the crimson strip
+  const b = document.getElementById('band').getContext('2d');
+  for (let x = 0; x < 360; x++) for (let y = 0; y < 9; y++) { const d = Math.abs(((x % 10) - 5)) + Math.abs(y - 4); b.fillStyle = d <= 1 ? C.mustard : d === 2 ? C.white : d === 3 ? C.black : d === 5 ? C.white : C.crimson; b.fillRect(x, y, 1, 1); }
+  // the small mark: one woven diamond
+  const m = document.getElementById('mark').getContext('2d');
+  for (let x = 0; x < 7; x++) for (let y = 0; y < 7; y++) { const d = Math.abs(x - 3) + Math.abs(y - 3); m.fillStyle = d === 0 ? C.crimson : d === 1 ? C.mustard : d === 2 ? C.white : d === 3 ? C.white : 'rgba(0,0,0,0)'; if (d <= 3) m.fillRect(x, y, 1, 1); }
+  // the cloth: 40 rows = the last 40 answers; wrong answers are black rows; the newest row brightest; unwoven warp below
+  const answers = Array.from({ length: 40 }, (_, i) => ![3, 9, 15, 22, 27, 31].includes(i));
+  const c = document.getElementById('cloth').getContext('2d');
+  for (let y = 0; y < 40; y++) for (let x = 0; x < 42; x++) {
+    const woven = y < 37;
+    if (!woven) { c.fillStyle = x % 3 === 0 ? '#2b2b2b' : '#efede6'; c.fillRect(x, y, 1, 1); continue; }
+    c.fillStyle = answers[y] ? motif(x, y, 14) : (x % 2 ? '#1c1c1c' : '#2a2a2a');
+    c.fillRect(x, y, 1, 1);
+    if (y === 36) { c.fillStyle = 'rgba(255,255,255,.28)'; c.fillRect(x, y, 1, 1); }
+  }
+</script>
+</body>
+</html>

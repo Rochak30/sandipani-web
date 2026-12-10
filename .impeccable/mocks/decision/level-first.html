@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:390px;height:844px;overflow:hidden}
+body{background:#ECEBF6;color:#1A1B2E;font-family:'Plus Jakarta Sans',sans-serif;padding:0 16px}
+.top{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mark{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28px;letter-spacing:.5px;text-shadow:0 0 14px rgba(109,91,166,.45)}
+.pill{font-size:13px;font-weight:700;color:#5A4795;background:#FCFBFF;border:1px solid #E2DFF0;border-radius:999px;padding:8px 14px;box-shadow:0 3px 0 #CEC9E3}
+.eyebrow{margin-top:18px;font-size:12px;font-weight:700;color:#5A4795;letter-spacing:.2px}
+h1{margin-top:8px;font-size:31px;line-height:1.12;font-weight:800;letter-spacing:-.6px}
+.lede{margin-top:10px;font-size:15.5px;line-height:1.45;color:#45456A}
+.ask{margin-top:24px;font-size:17px;font-weight:700}
+.group{margin-top:10px;font-size:12px;font-weight:700;color:#5E5D80}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.tile{background:#FCFBFF;border:1px solid #E2DFF0;border-radius:14px;padding:10px 10px 11px;box-shadow:0 4px 0 #CEC9E3;min-height:74px;position:relative}
+.tile b{display:block;margin-top:8px;font-size:13px;line-height:1.2;font-weight:700}
+.bars{display:flex;gap:3px;align-items:flex-end;height:14px}
+.bars i{display:block;width:6px;border-radius:2px;background:#E1DFEE}
+.bars i:nth-child(1){height:6px}.bars i:nth-child(2){height:10px}.bars i:nth-child(3){height:14px}
+.on1 i:nth-child(1),.on2 i:nth-child(-n+2),.on3 i{background:#6D5BA6}
+.tile.sel{background:#E9E4F8;border-color:#6D5BA6;box-shadow:0 4px 0 #4B3C85}
+.tick{position:absolute;top:8px;right:8px;width:18px;height:18px;border-radius:50%;background:#6D5BA6;color:#fff;font-size:11px;display:grid;place-items:center;font-weight:800}
+.panel{margin-top:16px;background:#FCFBFF;border:1px solid #E2DFF0;border-radius:18px;padding:16px;box-shadow:0 1px 2px rgba(42,33,99,.05),0 6px 16px -8px rgba(42,33,99,.12)}
+.panel h2{font-size:18px;font-weight:700}
+.facts{margin-top:4px;font-size:13px;color:#45456A}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font-size:12px;font-weight:600;background:#E6E4F2;border-radius:999px;padding:5px 10px;color:#45456A}
+.price{margin-top:12px;font-size:13px;color:#45456A}
+.price b{color:#1A1B2E}
+.cta{margin-top:14px;display:block;text-align:center;background:#6D5BA6;color:#fff;font-weight:700;font-size:16px;border-radius:14px;padding:15px;box-shadow:0 4px 0 #4B3C85,0 10px 20px -10px rgba(109,91,166,.7)}
+.unsure{margin-top:12px;text-align:center;font-size:13px;color:#5A4795;font-weight:600}
+</style></head><body>
+<div class="top"><span class="mark">Sandipani</span><span class="pill">Get the app</span></div>
+<p class="eyebrow">For ICAN students in Nepal</p>
+<h1>Daily ICAN practice that feels like a game.</h1>
+<p class="lede">Short sessions, every paper of your level, and a rank that climbs as you get sharper.</p>
+<p class="ask">Which level are you on?</p>
+<p class="group">CA levels</p>
+<div class="grid">
+  <div class="tile sel"><span class="tick">✓</span><span class="bars on1"><i></i><i></i><i></i></span><b>CA Foundation</b></div>
+  <div class="tile"><span class="bars on2"><i></i><i></i><i></i></span><b>CA Application</b></div>
+  <div class="tile"><span class="bars on3"><i></i><i></i><i></i></span><b>CA Advisory</b></div>
+</div>
+<p class="group">CAP levels</p>
+<div class="grid">
+  <div class="tile"><span class="bars on1"><i></i><i></i><i></i></span><b>CAP I</b></div>
+  <div class="tile"><span class="bars on2"><i></i><i></i><i></i></span><b>CAP II</b></div>
+  <div class="tile"><span class="bars on3"><i></i><i></i><i></i></span><b>CAP III</b></div>
+</div>
+<div class="panel">
+  <h2>CA Foundation</h2>
+  <p class="facts">4 papers · practice by topic or a whole subject</p>
+  <div class="chips"><span class="chip">P1 Accounting</span><span class="chip">P2 Assurance &amp; IS</span><span class="chip">P3 Business &amp; Finance</span><span class="chip">P4 Law &amp; Tax</span></div>
+  <p class="price"><b>3 days free</b>, then 10 questions a day. Premium NPR 999 a year.</p>
+  <span class="cta">Get Sandipani for Android</span>
+</div>
+<p class="unsure">Not sure of your level? It's on your ICAN admit card.</p>
+</body></html>

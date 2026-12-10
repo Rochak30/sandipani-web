@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-22T04:05:31.362Z",
+  "title": "Design System: Sandipani (website)",
+  "extensions": {
+    "colorMeta": {
+      "wall": {
+        "role": "neutral",
+        "displayName": "Limewash Wall",
+        "canonical": "#f1ede4",
+        "tonalRamp": [
+          "#2e291f",
+          "#554b35",
+          "#7f6e48",
+          "#a9915b",
+          "#baab87",
+          "#cec5b1",
+          "#e2ded4",
+          "#f4f3f0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Calendar Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Back of the Sheet",
+        "canonical": "#f8f6f1",
+        "tonalRamp": [
+          "#2e2a1e",
+          "#564c34",
+          "#817046",
+          "#ab9459",
+          "#bcac86",
+          "#cfc6b0",
+          "#e2ded4",
+          "#f4f3f0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Printer's Black",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "#3b3b3b",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "#666666",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Grid Hairline",
+        "canonical": "#e7e1d4",
+        "tonalRamp": [
+          "#2d2920",
+          "#534a36",
+          "#7c6d4b",
+          "#a58f5f",
+          "#b8a98a",
+          "#ccc4b2",
+          "#e1ded5",
+          "#f4f3f0"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Darker Hairline",
+        "canonical": "#d8d0bf",
+        "tonalRamp": [
+          "#2c2821",
+          "#514938",
+          "#796b4e",
+          "#a08d64",
+          "#b4a88d",
+          "#cac3b4",
+          "#e1ddd6",
+          "#f4f3f1"
+        ]
+      },
+      "patro-red": {
+        "role": "primary",
+        "displayName": "Patro Red",
+        "canonical": "#e03131",
+        "tonalRamp": [
+          "#381515",
+          "#6b1f1f",
+          "#a42323",
+          "#dd2727",
+          "#dc6565",
+          "#e19d9d",
+          "#ebcbcb",
+          "#f7eded"
+        ]
+      },
+      "patro-red-hover": {
+        "role": "primary",
+        "displayName": "Pressed Red",
+        "canonical": "#d02a2a",
+        "tonalRamp": [
+          "#361717",
+          "#672323",
+          "#9d2929",
+          "#d43030",
+          "#d66b6b",
+          "#dea1a1",
+          "#eacdcd",
+          "#f7eeee"
+        ]
+      },
+      "red-text": {
+        "role": "primary",
+        "displayName": "Red Ink for text",
+        "canonical": "#c92a2a",
+        "tonalRamp": [
+          "#361717",
+          "#672323",
+          "#9d2a2a",
+          "#d33131",
+          "#d66c6c",
+          "#dda1a1",
+          "#e9cdcd",
+          "#f6eeee"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Deep Red",
+        "canonical": "#9e1d1d",
+        "tonalRamp": [
+          "#361616",
+          "#682121",
+          "#a02727",
+          "#d72d2d",
+          "#d86969",
+          "#df9f9f",
+          "#eacccc",
+          "#f7eeee"
+        ]
+      },
+      "red-soft": {
+        "role": "primary",
+        "displayName": "Red Wash",
+        "canonical": "#fdecec",
+        "tonalRamp": [
+          "#391313",
+          "#6e1b1b",
+          "#aa1d1d",
+          "#e61e1e",
+          "#e25f5f",
+          "#e59a9a",
+          "#edcaca",
+          "#f7eded"
+        ]
+      },
+      "pen": {
+        "role": "primary",
+        "displayName": "Ballpoint Red",
+        "canonical": "#d42222",
+        "tonalRamp": [
+          "#371515",
+          "#6a2020",
+          "#a32424",
+          "#db2929",
+          "#db6666",
+          "#e19e9e",
+          "#ebcccc",
+          "#f7eeee"
+        ]
+      },
+      "today-blue": {
+        "role": "secondary",
+        "displayName": "Today Blue",
+        "canonical": "#1c4e9c",
+        "tonalRamp": [
+          "#162337",
+          "#213d69",
+          "#2756a0",
+          "#2c6fd8",
+          "#6894d9",
+          "#9fb8df",
+          "#ccd8ea",
+          "#eef1f7"
+        ]
+      },
+      "blue-soft": {
+        "role": "secondary",
+        "displayName": "Blue Wash",
+        "canonical": "#eef3fc",
+        "tonalRamp": [
+          "#162237",
+          "#213b69",
+          "#2652a1",
+          "#2c69d9",
+          "#6890d9",
+          "#9fb6e0",
+          "#ccd7ea",
+          "#eef1f7"
+        ]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Ochre",
+        "canonical": "#d9a441",
+        "tonalRamp": [
+          "#362b17",
+          "#674f23",
+          "#9e7529",
+          "#d49b30",
+          "#d7b16b",
+          "#dec9a0",
+          "#eae0cd",
+          "#f7f4ee"
+        ]
+      },
+      "ochre-hi": {
+        "role": "tertiary",
+        "displayName": "Ochre Light",
+        "canonical": "#f0d283",
+        "tonalRamp": [
+          "#392f14",
+          "#6d571d",
+          "#a8821f",
+          "#e3ae21",
+          "#e0bd61",
+          "#e3d09b",
+          "#ece3ca",
+          "#f7f5ed"
+        ]
+      },
+      "ochre-lo": {
+        "role": "tertiary",
+        "displayName": "Ochre Shade",
+        "canonical": "#b9822a",
+        "tonalRamp": [
+          "#352a17",
+          "#654c24",
+          "#9b702c",
+          "#d09434",
+          "#d4ac6e",
+          "#dcc6a2",
+          "#e9dece",
+          "#f6f3ee"
+        ]
+      },
+      "ochre-ink": {
+        "role": "tertiary",
+        "displayName": "Ochre Ink",
+        "canonical": "#3a2400",
+        "tonalRamp": [
+          "#3e2c0f",
+          "#785111",
+          "#bb790c",
+          "#fea006",
+          "#f2b450",
+          "#edca91",
+          "#f1e1c6",
+          "#f9f4ec"
+        ]
+      },
+      "ochre-text": {
+        "role": "tertiary",
+        "displayName": "Ochre Text",
+        "canonical": "#8a5a00",
+        "tonalRamp": [
+          "#3e2d0f",
+          "#785511",
+          "#bb7e0c",
+          "#fea806",
+          "#f2b950",
+          "#edcd91",
+          "#f1e2c6",
+          "#f9f4ec"
+        ]
+      },
+      "green": {
+        "role": "tertiary",
+        "displayName": "Ledger Green",
+        "canonical": "#1f7a4d",
+        "tonalRamp": [
+          "#183426",
+          "#266345",
+          "#2f9764",
+          "#39cc83",
+          "#71d1a1",
+          "#a4dbc0",
+          "#cee8db",
+          "#eef6f2"
+        ]
+      },
+      "green-soft": {
+        "role": "tertiary",
+        "displayName": "Green Wash",
+        "canonical": "#e8f5ee",
+        "tonalRamp": [
+          "#1d3026",
+          "#315943",
+          "#418661",
+          "#51b37e",
+          "#81c19e",
+          "#add1be",
+          "#d3e4db",
+          "#f0f5f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section headings, standing alone over a 2px ink rule."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Inner pages' h1 inside PageShell."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 17px; read pages 1.65 line height at 68ch."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero lede and section intros."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta lines, buttons, chips; sentence case, never uppercase."
+      },
+      "number": {
+        "displayName": "Number",
+        "purpose": "Pure numbers only (Elo, timers, scores)."
+      },
+      "patro-date": {
+        "displayName": "Patro Date",
+        "purpose": "Bikram Sambat day numerals in the patro grid (21px phone, 31px wide)."
+      },
+      "patro-month": {
+        "displayName": "Patro Month",
+        "purpose": "BS month span over the grid and in the header band."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 0 0 1px var(--rule), 0 1px 0 rgb(18 18 18 / 0.04), 0 22px 44px -24px rgb(58 36 0 / 0.32)",
+        "purpose": "Calendar sheets, the question slip, price table, rank list."
+      },
+      {
+        "name": "lift",
+        "value": "0 30px 60px -30px rgb(58 36 0 / 0.45)",
+        "purpose": "A sheet pulled forward."
+      },
+      {
+        "name": "press-red",
+        "value": "0 3px 8px -2px rgb(158 29 29 / 0.45), 0 14px 26px -14px rgb(158 29 29 / 0.6)",
+        "purpose": "The red button at rest."
+      },
+      {
+        "name": "press-red-down",
+        "value": "0 1px 3px rgb(158 29 29 / 0.45)",
+        "purpose": "The red button pressed."
+      },
+      {
+        "name": "press-paper",
+        "value": "0 2px 6px -1px rgb(18 18 18 / 0.2), 0 10px 20px -12px rgb(18 18 18 / 0.32)",
+        "purpose": "Paper buttons and idle answer options at rest."
+      },
+      {
+        "name": "press-paper-down",
+        "value": "0 1px 2px rgb(18 18 18 / 0.25)",
+        "purpose": "Paper buttons pressed."
+      },
+      {
+        "name": "phone",
+        "value": "0 2px 0 rgb(255 255 255 / 0.08) inset, 0 34px 60px -30px rgb(18 18 18 / 0.65), 0 10px 20px -12px rgb(18 18 18 / 0.35)",
+        "purpose": "The ink phone holding app screens."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-strong",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Every everyday transition: presses and chips 140ms, rises and fades 300-320ms."
+      },
+      {
+        "name": "patro-flip-in",
+        "value": "620ms ease-out-strong, rotateX(-82deg) to 0, top origin, 1600px perspective",
+        "purpose": "The patro page turning to the exam month."
+      },
+      {
+        "name": "pen-draw",
+        "value": "520-900ms cubic-bezier(0.55, 0.1, 0.25, 1), stroke-dashoffset to 0",
+        "purpose": "The red ballpoint tracing its reserved marks."
+      },
+      {
+        "name": "answer-pop",
+        "value": "380ms cubic-bezier(0.34, 1.56, 0.64, 1), scale 1.03",
+        "purpose": "A right answer."
+      },
+      {
+        "name": "answer-shake",
+        "value": "380ms ease-out-strong, translateX -6/5/-3px",
+        "purpose": "A wrong answer."
+      },
+      {
+        "name": "box-idle",
+        "value": "float 3.2s + wiggle 4.6s, infinite",
+        "purpose": "Today's gift box inviting a tap."
+      },
+      {
+        "name": "box-shake / lid-open / pick-in",
+        "value": "560ms shake, 520ms overshoot lid and pick, paper confetti",
+        "purpose": "Opening the box: the win moment."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all of the above off; recordings show posters on Save-Data, 2G, <=2GB memory or <=2 cores",
+        "purpose": "Lively, never heavy."
+      },
+      {
+        "name": "ease-spring",
+        "value": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "purpose": "Wins only: the gift box pick, a right answer, the tear-off lift."
+      },
+      {
+        "name": "motion-gate",
+        "value": "html[data-motion=rich|off] set before first paint (src/lib/motion.ts MOTION_GATE)",
+        "purpose": "Every hidden or offset state lives under [data-motion=rich]; reduced motion, Save-Data, 2G, ≤2 GB or ≤2 cores get the still page."
+      },
+      {
+        "name": "hero-intro",
+        "value": "once per visit on /, ~1.35s: band 420ms, headline settle 0.18em 600ms, rises 420ms at 300/360/420ms, day wave 340ms at 200ms+(row+col)×18ms, pen at 600ms and 900ms",
+        "purpose": "The one authored moment; the headline (LCP) is never clipped or faded."
+      },
+      {
+        "name": "scroll-linked",
+        "value": "animation-timeline: scroll(root) / view() / named --modes, --ranks, inside @supports",
+        "purpose": "Reading-progress pen line, section rules drawing, modes phone turn, rank gems lighting, tear-off fan, closing band wipe and QR swing."
+      },
+      {
+        "name": "split-lines",
+        "value": "GSAP SplitText, lines masked, 0.6s, stagger 0.06s, expo.out; lazy, after idle and fonts",
+        "purpose": "Section headings rise line by line as they enter, then revert to plain text."
+      },
+      {
+        "name": "pen-on-view",
+        "value": "[data-pen-on-view] gets .pen-draw once at 50% visible",
+        "purpose": "Pen marks below the fold (NPR 999) draw once, never scrubbed."
+      },
+      {
+        "name": "view-transitions",
+        "value": "@view-transition navigation:auto; site-header held; level switch slides only the level section sideways (.page-in/.page-out, direction by level order)",
+        "purpose": "Page-to-page and level changes read as turning a patro page; skipped when the gate is off."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "min-supported",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Red Button",
+      "kind": "button",
+      "refersTo": "button-red",
+      "description": "The one main action per view: patro red, soft red shadow, sinks 2px on press.",
+      "html": "<button class=\"ds-btn-red\">Get it first on Android <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></button>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-btn-red{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 28px;background:var(--red);color:#fff;font:800 18px/1 \"Schibsted Grotesk\",sans-serif;border:0;border-radius:10px;box-shadow:var(--press-red);cursor:pointer;transition:transform 140ms var(--ease),box-shadow 140ms var(--ease),background-color 140ms var(--ease)}.ds-btn-red:hover{background:#d02a2a;transform:translateY(-1px)}.ds-btn-red:active{transform:translateY(2px);box-shadow:var(--press-red-down)}.ds-btn-red:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}.ds-btn-red:disabled{background:var(--paper-2);color:var(--muted);box-shadow:none;transform:none;outline:1.5px solid var(--rule-2);outline-offset:-1.5px;cursor:not-allowed}"
+    },
+    {
+      "name": "Paper Button",
+      "kind": "button",
+      "refersTo": "button-paper",
+      "description": "Second actions and the patro page arrows: white paper, 1.5px ink outline, soft shadow.",
+      "html": "<button class=\"ds-btn-paper\">Next question <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></button>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-btn-paper{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;background:var(--paper);color:var(--ink);font:700 16px/1 \"Schibsted Grotesk\",sans-serif;border:1.5px solid var(--ink);border-radius:10px;box-shadow:var(--press-paper);cursor:pointer;transition:transform 140ms var(--ease),box-shadow 140ms var(--ease),background-color 140ms var(--ease)}.ds-btn-paper:hover{background:var(--paper-2);transform:translateY(-1px)}.ds-btn-paper:active{transform:translateY(2px);box-shadow:var(--press-paper-down)}.ds-btn-paper:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+    },
+    {
+      "name": "Exam Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Exam-date shortcuts and level choices; selected fills ink.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chips-lead\">Exam in</span><button class=\"ds-chip\">14 days</button><button class=\"ds-chip\" aria-pressed=\"true\">30 days</button><button class=\"ds-chip\">45 days</button></div>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ds-chips-lead{font:800 15px \"Schibsted Grotesk\",sans-serif;color:var(--ink);margin-right:4px}.ds-chip{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--rule-2);border-radius:999px;background:var(--paper);color:var(--ink-2);font:700 15px \"Schibsted Grotesk\",sans-serif;cursor:pointer;transition:border-color 140ms var(--ease),background-color 140ms var(--ease),color 140ms var(--ease)}.ds-chip:hover{border-color:var(--ink);color:var(--ink)}.ds-chip[aria-pressed=\"true\"]{border-color:var(--ink);background:var(--ink);color:var(--paper)}.ds-chip:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "header-band",
+      "description": "Flat printed ochre band with punched holes, the logo, links and this BS month.",
+      "html": "<header class=\"ds-band\"><span class=\"ds-holes\"></span><a class=\"ds-wm\" href=\"#\">Sandipani</a><nav class=\"ds-nav\"><a href=\"#\">How it works</a><a href=\"#\">Levels</a><a href=\"#\">Prices</a><span class=\"ds-bs\" lang=\"ne\">मंसिर २०८३</span></nav></header>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-band{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;height:86px;padding:14px 32px 0;background:var(--gold);color:var(--gold-ink);border-bottom:2px solid rgb(58 36 0 / .6);border-radius:6px 6px 0 0}.ds-holes{position:absolute;left:22px;right:22px;top:7px;height:10px;background-image:radial-gradient(circle at 50% 50%,var(--wall) 0 3px,rgb(58 36 0 / .45) 3.3px 4px,transparent 4.3px);background-size:20px 10px;background-repeat:space no-repeat}.ds-wm{display:flex;flex-direction:column;font:900 25px/0.9 \"Schibsted Grotesk\",sans-serif;letter-spacing:-.035em;color:var(--gold-ink);text-decoration:none}.ds-wm small{font:800 13px/1 Mukta,\"Noto Sans Devanagari\",sans-serif;margin-top:3px}.ds-nav{display:flex;align-items:center;gap:20px}.ds-nav a{font:700 15.5px \"Schibsted Grotesk\",sans-serif;color:var(--gold-ink);text-decoration:none;text-underline-offset:6px;text-decoration-thickness:2px}.ds-nav a:hover{text-decoration:underline}.ds-nav a:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}.ds-bs{font:800 26px/1 Mukta,\"Noto Sans Devanagari\",sans-serif}"
+    },
+    {
+      "name": "Calendar Sheet",
+      "kind": "card",
+      "refersTo": "calendar-sheet",
+      "description": "White paper on a hairline with a warm soft fall; anything hung or laid on the wall.",
+      "html": "<div class=\"ds-wall\"><article class=\"ds-sheet\"><h3>Three questions. Beat the clock.</h3><p>Pick an answer, then Check. Each question has its own time.</p></article></div>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-wall{background:var(--wall);padding:28px}.ds-sheet{background:var(--paper);border-radius:6px;padding:28px;box-shadow:0 0 0 1px var(--rule),0 1px 0 rgb(18 18 18 / .04),0 22px 44px -24px rgb(58 36 0 / .32)}.ds-sheet h3{margin:0;font:900 26px/1.15 \"Schibsted Grotesk\",sans-serif;letter-spacing:-.015em;color:var(--ink)}.ds-sheet p{margin:10px 0 0;font:400 17px/1.6 \"Schibsted Grotesk\",sans-serif;color:var(--ink-2)}"
+    },
+    {
+      "name": "Ruled Panel",
+      "kind": "card",
+      "refersTo": "ruled-panel",
+      "description": "Flat white panel with a 1.5px ink outline and no shadow: scoreboards, quests, mastery.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-panel-row\"><div><p class=\"ds-panel-t\">Bronze</p><p class=\"ds-panel-m\">Your rank</p></div><p class=\"ds-num\">452</p></div></div>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-panel{background:var(--paper);border:1.5px solid var(--ink);border-radius:6px;padding:24px}.ds-panel-row{display:flex;align-items:center;justify-content:space-between}.ds-panel-t{margin:0;font:900 28px/1.1 \"Schibsted Grotesk\",sans-serif;letter-spacing:-.02em;color:var(--ink)}.ds-panel-m{margin:2px 0 0;font:700 15px \"Schibsted Grotesk\",sans-serif;color:var(--muted)}.ds-num{margin:0;font:900 34px/1 \"Schibsted Grotesk\",sans-serif;font-variant-numeric:tabular-nums lining-nums;color:var(--ink)}"
+    },
+    {
+      "name": "Answer Option",
+      "kind": "custom",
+      "refersTo": "answer-option",
+      "description": "A question answer: paper with soft press; picked goes blue; checked right green with a pen tick.",
+      "html": "<div class=\"ds-answers\"><button class=\"ds-ans\"><span class=\"ds-l\">A</span>Rs 1,13,000</button><button class=\"ds-ans ds-picked\" aria-pressed=\"true\"><span class=\"ds-l\">B</span>Rs 1,00,000</button><button class=\"ds-ans ds-right\"><span class=\"ds-l\">C</span>Rs 13,000<svg class=\"ds-tick\" viewBox=\"0 0 40 30\"><path d=\"M4 16l10 10L36 4\"/></svg></button></div>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-answers{display:grid;gap:12px}.ds-ans{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 56px 12px 12px;border:1.5px solid var(--ink);border-radius:8px;background:var(--paper);color:var(--ink);font:600 16.5px \"Schibsted Grotesk\",sans-serif;text-align:left;box-shadow:var(--press-paper);cursor:pointer;transition:background-color 150ms var(--ease),border-color 150ms var(--ease),transform 150ms var(--ease),box-shadow 150ms var(--ease)}.ds-ans:hover{background:var(--paper-2)}.ds-ans:active{transform:translateY(2px);box-shadow:var(--press-paper-down)}.ds-ans:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}.ds-l{display:grid;place-items:center;width:32px;height:32px;border:1.5px solid currentColor;border-radius:999px;font-weight:900;font-size:14px}.ds-picked{border-color:var(--blue);background:var(--blue-soft);box-shadow:0 2px 8px -2px rgb(28 78 156 / .4)}.ds-picked .ds-l{background:var(--blue);border-color:var(--blue);color:#fff}.ds-right{border-color:var(--green);background:var(--green-soft);box-shadow:none}.ds-tick{position:absolute;right:14px;width:30px;height:24px;fill:none;stroke:var(--pen);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Patro Grid",
+      "kind": "custom",
+      "refersTo": "calendar-sheet",
+      "description": "The signature: BS dates in Mukta, English date small, today ringed blue, ochre check diamonds, the exam circled in pen.",
+      "html": "<div class=\"ds-patro\"><div class=\"ds-c ds-today\"><b lang=\"ne\">६</b><i>22</i><span>Today</span></div><div class=\"ds-c\"><b lang=\"ne\">७</b><i>23</i><span class=\"ds-pr\">20 min</span></div><div class=\"ds-c\"><b lang=\"ne\" class=\"ds-sat\">१२</b><i>28</i><span class=\"ds-ck\">Check</span></div><div class=\"ds-c\"><b lang=\"ne\" class=\"ds-sat ds-exam\">७<svg viewBox=\"0 0 100 80\" preserveAspectRatio=\"none\"><path d=\"M86 30C80 9 30 4 13 22 1 36 10 63 42 70c27 6 52-6 51-28-1-14-17-24-34-25\"/></svg></b><i>22</i><span class=\"ds-ex\">Exam</span></div></div>",
+      "css": ":host{--wall:#f1ede4;--paper:#fff;--paper-2:#f8f6f1;--ink:#121212;--ink-2:#3b3b3b;--muted:#666;--rule:#e7e1d4;--rule-2:#d8d0bf;--red:#e03131;--red-text:#c92a2a;--red-soft:#fdecec;--pen:#d42222;--blue:#1c4e9c;--blue-soft:#eef3fc;--gold:#d9a441;--gold-ink:#3a2400;--gold-text:#8a5a00;--green:#1f7a4d;--green-soft:#e8f5ee;--press-red:0 3px 8px -2px rgb(158 29 29 / .45),0 14px 26px -14px rgb(158 29 29 / .6);--press-red-down:0 1px 3px rgb(158 29 29 / .45);--press-paper:0 2px 6px -1px rgb(18 18 18 / .2),0 10px 20px -12px rgb(18 18 18 / .32);--press-paper-down:0 1px 2px rgb(18 18 18 / .25);--ease:cubic-bezier(.23,1,.32,1);font-family:\"Schibsted Grotesk\",ui-sans-serif,system-ui,sans-serif}.ds-patro{display:grid;grid-template-columns:repeat(4,96px);border-left:1px solid var(--rule);border-top:1px solid var(--rule)}.ds-c{position:relative;display:flex;flex-direction:column;min-height:80px;padding:6px 8px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}.ds-c b{position:relative;font:800 31px/1 Mukta,\"Noto Sans Devanagari\",sans-serif;color:var(--ink)}.ds-c i{position:absolute;top:8px;right:8px;font:700 12px \"Schibsted Grotesk\",sans-serif;font-style:normal;color:var(--muted)}.ds-c span{margin-top:auto;font:800 12.5px \"Schibsted Grotesk\",sans-serif;color:var(--muted)}.ds-today{background:var(--blue-soft)}.ds-today::after{content:\"\";position:absolute;inset:3px;border:2px solid var(--blue);border-radius:6px}.ds-today b,.ds-today span{color:var(--blue)}.ds-sat{color:var(--red)!important}.ds-ck{color:var(--gold-text)!important}.ds-ck::before{content:\"\";display:inline-block;width:9px;height:9px;margin-right:5px;background:var(--gold);transform:rotate(45deg)}.ds-ex{color:var(--red-text)!important}.ds-exam svg{position:absolute;top:-42%;left:-46%;width:192%;height:184%;overflow:visible;fill:none;stroke:var(--pen);stroke-width:4;stroke-linecap:round}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Patro",
+    "overview": "**Creative North Star: \"The Patro\"**\n\nThe site is a Nepali bank wall calendar. Sandipani plans every day back from a student's exam, so the page is printed like the patro on the family wall: white calendar paper, a flat ochre header band punched with a row of holes, black type, Saturdays and holidays in patro red, today ringed in blue, Sprint checks as ochre diamonds, and one red ballpoint that circles the exam day and marks answers. Everything a student sees is something a patro would carry, or something a student would draw on one with a pen.\n\nThe world is light, printed and tactile, never glossy. Depth comes from paper on a wall: the hung hero sheet and the inner-page sheets cast a soft, warm fall of shadow onto the limewashed wall, and pressables lift gently off the paper on blurred shadows. Type is heavy and tight in English and bold Devanagari for the calendar itself, so headlines read like a printer's display line and the dates read like a real patro. Density is generous: one measured section rhythm, wide gutters, two-column spreads on desktop that stack to one column at 360px.\n\nLiveliness comes from the calendar's own behaviour, not decoration: the page flips to your exam's month, the pen draws its circle, the daily box floats and bursts, flash cards tear off a pad. All of it stops under reduced motion, and the heavy parts (screen recordings) fall back to stills on Save-Data and weak phones. The site deliberately does not wear the app's dusk purple, pink or Plus Jakarta Sans; it shares the app's facts, words and real screens, not its colours.",
+    "keyCharacteristics": [
+      "White calendar paper as the page ground; the warm wall shows only around hung sheets.",
+      "Flat printed ochre header band with punched holes, carrying the logo and this month in Bikram Sambat.",
+      "Black Schibsted Grotesk at weight 900 for headlines; Mukta ExtraBold for every Devanagari date, month and weekday.",
+      "Patro semantics in colour: red for Saturdays, the exam and the main action; blue for today; ochre for checks.",
+      "One red ballpoint, used sparingly, that draws itself in.",
+      "Sections open on a 2px ink printed rule, never on an eyebrow label."
+    ],
+    "rules": [
+      {
+        "name": "The Patro Semantics Rule",
+        "body": "Red means Saturday, the exam, or the one action to take; blue means today or your current choice; ochre means a check or a reward. Never swap them for decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The White Paper Rule",
+        "body": "The page ground is white calendar paper. The Limewash Wall shows only where a sheet hangs on it (the hero sheet and inner-page sheets); sections below the hero sit on paper, not wall.",
+        "section": "colors"
+      },
+      {
+        "name": "The 4.5 Rule",
+        "body": "Every text pairing is 4.5:1 or better on the surface it sits on. Use Red Ink for small red words, Ochre Text for ochre words on white, and Ochre Ink on the band; raw Patro Red and raw Ochre are not text colours on white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Scripts Rule",
+        "body": "Devanagari (Mukta ExtraBold, `lang=\"ne\"`) is for patro dates, month and weekday names, and \"आज\". Everything else is Schibsted Grotesk. Bikram Sambat dates always come from `src/lib/bs-date.ts`, never hand-written.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pure Number Rule",
+        "body": "Tabular lining figures apply only to pure numbers that count or tick (Elo, timers, scores, \"P5\", step digits in circles). Never to prose with commas or words around the figure.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "No eyebrow or kicker label above a heading. A meta line (paper, date, \"Your rank\") goes under the heading or beside it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Press Rule",
+        "body": "Pressables use soft blurred shadows (Press red, Press paper) and sink 2px on press. Never a hard zero-blur offset lip.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hung Sheet Rule",
+        "body": "Only a sheet hung on the wall (and the leaves, pads and phone placed on it) casts a long fall; outlined panels on paper stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set the page ground in Calendar Paper (#ffffff) and show the Limewash Wall (#f1ede4) only behind the hung hero sheet and around inner-page sheets.",
+      "**Do** print the header band in flat Ochre (#d9a441) with Ochre Ink (#3a2400) text and a row of punched holes along its top.",
+      "**Do** open every home section on a 2px Printer's Black rule, with the heading standing alone and any meta line under it.",
+      "**Do** keep Devanagari (Mukta ExtraBold) for patro dates, month and weekday names, and take every BS date from `src/lib/bs-date.ts`.",
+      "**Do** use tabular figures (`num`) only on pure numbers.",
+      "**Do** reserve the red ballpoint for its listed marks: \"circled.\" in the hero, the exam day, ticks and crosses on a checked answer, NPR 999, the active mode underline, passed ranks.",
+      "**Do** give pressables the soft Press red / Press paper shadows and a 2px sink on press.",
+      "**Do** keep every text pairing at 4.5:1 or better, using Red Ink (#c92a2a) and Ochre Text (#8a5a00) for small coloured words.",
+      "**Do** turn every animation off under reduced motion, and let screen recordings fall back to posters on Save-Data and weak phones.",
+      "**Do** word the main CTA from `site.download.available`."
+    ],
+    "donts": [
+      "**Don't** put an eyebrow or kicker label above a heading.",
+      "**Don't** give the header band a foil shine, gradient or imitation wire binding; it is flat printed ink with punched holes.",
+      "**Don't** use hard zero-blur offset shadows (lips) on any pressable.",
+      "**Don't** use the pen as decoration, a fill or a text colour, or add pen marks beyond the reserved set.",
+      "**Don't** apply tabular figures to prose with commas or words.",
+      "**Don't** set English in Mukta or Devanagari in Schibsted Grotesk.",
+      "**Don't** wear the app's palette or type (Dusk Purple, Warm Pink, Deep Night Blue, Plus Jakarta Sans) on the site.",
+      "**Don't** use raw Patro Red (#e03131) or raw Ochre (#d9a441) for small text on white."
+    ]
+  }
+}

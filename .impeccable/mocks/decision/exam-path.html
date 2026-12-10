@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:390px;height:844px;overflow:hidden}
+body{background:#1A1B2E;color:#F4F1F6;font-family:'Plus Jakarta Sans',sans-serif;padding:0 16px;position:relative}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 26% at 50% 30%,rgba(109,91,166,.55),transparent 70%),radial-gradient(36% 14% at 62% 28%,rgba(240,138,186,.25),transparent 70%);pointer-events:none}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px}
+.mark{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28px;color:#FFD6C9;letter-spacing:1px;text-shadow:0 0 16px rgba(109,91,166,.9)}
+.pill{font-size:13px;font-weight:700;color:#F4F1F6;border:1px solid #3E3F50;border-radius:999px;padding:8px 14px;background:#25263A}
+.wrap{position:relative}
+.date{margin-top:22px;display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:#BAB6C9;background:#25263A;border:1px solid #3E3F50;border-radius:999px;padding:7px 12px}
+.date b{color:#FFD6C9}
+h1{margin-top:14px;font-size:44px;line-height:1.02;font-weight:800;letter-spacing:-1.2px}
+h1 span{color:#FFD6C9}
+.lede{margin-top:12px;font-size:15.5px;line-height:1.45;color:#BAB6C9}
+svg{display:block;margin-top:14px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#BAB6C9;margin-top:4px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.cta{margin-top:20px;display:block;text-align:center;background:#7462B4;color:#fff;font-weight:700;font-size:16px;border-radius:14px;padding:15px;box-shadow:0 4px 0 #4B3D86,0 10px 22px -10px rgba(116,98,180,.9)}
+.note{margin-top:10px;text-align:center;font-size:12.5px;color:#9894AC}
+.sample{position:absolute;right:0;top:24px;font-size:11px;color:#9894AC}
+</style></head><body><div class="glow"></div>
+<div class="top"><span class="mark">Sandipani</span><span class="pill">Get the app</span></div>
+<div class="wrap">
+<span class="sample">Sample plan</span>
+<span class="date">Your exam <b>Sun 20 Dec</b></span>
+<h1>42 days.<br><span>One path</span> to exam day.</h1>
+<p class="lede">Tell Sandipani when your exam is. It lays out a daily routine for each tricky topic and checks you every week.</p>
+<svg width="358" height="250" viewBox="0 0 358 250" aria-hidden="true">
+  <path d="M20 30 H338 Q350 30 350 52 V64 Q350 86 328 86 H30 Q8 86 8 108 V120 Q8 142 30 142 H328 Q350 142 350 164 V176 Q350 198 328 198 H40" fill="none" stroke="#2A2B37" stroke-width="3"/>
+  <g fill="#FFD6C9"><circle cx="24" cy="30" r="7"/><circle cx="62" cy="30" r="7"/><circle cx="100" cy="30" r="7"/><circle cx="138" cy="30" r="7"/><circle cx="176" cy="30" r="7"/><circle cx="214" cy="30" r="7"/></g>
+  <circle cx="252" cy="30" r="9" fill="#E9A23B"/><circle cx="252" cy="30" r="13" fill="none" stroke="#FFD978" stroke-width="2"/>
+  <circle cx="290" cy="30" r="12" fill="#7462B4"/><circle cx="290" cy="30" r="18" fill="none" stroke="#B9ADF2" stroke-opacity=".5" stroke-width="3"/>
+  <g fill="none" stroke="#3E3F50" stroke-width="2.5"><circle cx="328" cy="30" r="7"/><circle cx="318" cy="86" r="7"/><circle cx="280" cy="86" r="7"/><circle cx="242" cy="86" r="7"/><circle cx="204" cy="86" r="7"/><circle cx="166" cy="86" r="7"/><circle cx="128" cy="86" r="7"/><circle cx="52" cy="86" r="7"/><circle cx="62" cy="142" r="7"/><circle cx="100" cy="142" r="7"/><circle cx="138" cy="142" r="7"/><circle cx="176" cy="142" r="7"/><circle cx="214" cy="142" r="7"/><circle cx="290" cy="142" r="7"/><circle cx="328" cy="142" r="7"/><circle cx="304" cy="198" r="7"/><circle cx="266" cy="198" r="7"/><circle cx="228" cy="198" r="7"/><circle cx="190" cy="198" r="7"/></g>
+  <g fill="#E9A23B"><circle cx="90" cy="86" r="8"/><circle cx="24" cy="142" r="8"/><circle cx="252" cy="142" r="8"/><circle cx="152" cy="198" r="8"/></g>
+  <circle cx="108" cy="198" r="10" fill="#E9A23B"/><path d="M60 186 v24 M60 186 h22 l-5 6 5 6 h-22" stroke="#FFD6C9" stroke-width="2.5" fill="#FFD6C9" fill-opacity=".9"/>
+  <text x="54" y="232" fill="#FFD6C9" font-family="Plus Jakarta Sans" font-weight="700" font-size="13">Exam day</text>
+  <text x="270" y="64" fill="#B9ADF2" font-family="Plus Jakarta Sans" font-weight="700" font-size="12">Today</text>
+</svg>
+<div class="legend"><span><i style="background:#FFD6C9"></i>Done</span><span><i style="background:#7462B4"></i>Today</span><span><i style="border:2px solid #3E3F50"></i>Ahead</span><span><i style="background:#E9A23B"></i>Check</span></div>
+<span class="cta">Get Sandipani for Android</span>
+<p class="note">3 days free on every level. No card needed.</p>
+</div>
+</body></html>

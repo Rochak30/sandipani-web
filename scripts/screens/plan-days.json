@@ -1,0 +1,11 @@
+{"out": "days", "profile": "prof-main", "clickWait": 700, "steps": [
+ ["seed", {"sandipani-progress-v2": {"state": {"profile": {"name": "Aarati Shrestha", "accent": null, "activeTitle": null}, "learner": {"age": 21, "institution": "Kathmandu College", "examTrack": "ican", "capLevel": "foundation", "onboardedAt": 1762100000000, "survey": null}, "levelsSeen": ["foundation"]}, "version": 0}, "sandipani-settings-v1": {"state": {"themeMode": "light"}, "version": 0}}],
+ ["clock", -6, 8, 18], ["go", "/", 3500], ["session", "Assurance and Information Systems", "The Concept of Assurance", "Beat the Clock", 12, [2, 5]], ["shot", "d6-results"], ["wait", 1200],
+ ["clock", -5, 8, 18], ["go", "/", 3500], ["session", "Law and Taxation", "Sources and Types of Tax Law", "Beat the Clock", 12, [1]], ["wait", 1200],
+ ["clock", -4, 8, 18], ["go", "/", 3500], ["session", "Assurance and Information Systems", "Professional Ethics", "Beat the Clock", 12, [3, 6]], ["wait", 1200],
+ ["clock", -3, 8, 18], ["go", "/", 3500], ["session", "Law and Taxation", "Contracts under the National Civil Code", "Beat the Clock", 12, [0, 4]], ["wait", 1200],
+ ["clock", -2, 8, 18], ["go", "/", 3500], ["session", "Assurance and Information Systems", "Data Security", "Beat the Clock", 12, [2]], ["wait", 1200],
+ ["clock", -1, 8, 18], ["go", "/", 3500], ["session", "Law and Taxation", "Labour Act, 2074", "Beat the Clock", 12, []], ["wait", 1200],
+ ["session", "Assurance and Information Systems", "Financial Technology", "Beat the Clock", 12, [5]], ["wait", 1200],
+ ["clock", 0, 6, 18], ["go", "/", 4000], ["shot", "home-check"], ["dump", "student-after-days.json"], ["text", 700]
+]}
